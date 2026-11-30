@@ -1,9 +1,8 @@
 # Carbon Studio v0.4.0 — Signed PC save editor (experimental)
+Static HTML/CSS/JavaScript. Extract the complete ZIP and open index.html in a modern browser, or upload all 12 files to the root of a GitHub Pages repository. No server, dependency installation, telemetry, account or game asset downloads. Save processing is local. No personal save or installation key is included.
 
 ## Editor right in your browser
 https://xdomokun.github.io/nfscarbon-studio/
-
-Static HTML/CSS/JavaScript. Extract the complete ZIP and open index.html in a modern browser, or upload all 12 files to the root of a GitHub Pages repository. No server, dependency installation, telemetry, account or game asset downloads. Save processing is local. No personal save or installation key is included.
 
 ## Major change: full PC signing
 The editor recomputes Game MD5, the 16-byte file signature and all three EA CRCs, in the correct order. The original installation key is preserved byte for byte; the editor does not generate, expose, transfer or change the key. Original export remains an exact byte-for-byte backup. Editing is blocked when the original fails any integrity check. Edited export uses the original filename, without the previous NEEDS-SIGNATURE extension. This is verified against the supplied 0x4602c-byte PC layout only; **in-game loading and gameplay effects are not yet tested**. Close the game, back up your complete profile folder, and test only offline. Do not publish saves: their headers may contain installation-specific information.
