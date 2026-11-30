@@ -1,5 +1,8 @@
 # Carbon Studio v0.4.0 — Signed PC save editor (experimental)
 
+## Editor right in your browser
+https://xdomokun.github.io/nfscarbon-studio/
+
 Static HTML/CSS/JavaScript. Extract the complete ZIP and open index.html in a modern browser, or upload all 12 files to the root of a GitHub Pages repository. No server, dependency installation, telemetry, account or game asset downloads. Save processing is local. No personal save or installation key is included.
 
 ## Major change: full PC signing
